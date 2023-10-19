@@ -9,7 +9,7 @@
 <body>
 <!--StartFragment-->
 
-Meachanical Components | Electric Components
+Mechanical Components | Electric Components
 -- | --
 Wheels | Bluetooth Module|
 Dc motors | Arduino Mega|
