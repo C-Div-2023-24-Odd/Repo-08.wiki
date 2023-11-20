@@ -5,3 +5,5 @@
 | 3.    |cost               |machine should be built within the budget of 3000 | 
 | 4.    | no.of design      | The machine should design a rangoli less than 3 min |
 | 5.    | materials to be used  | the materials should be user friendly |
+| 6.    |                      |                                       |
+|    
